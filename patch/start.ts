@@ -20,7 +20,7 @@ export default async function() {
 
   } else  {
       store.api.piped = ['https://api.piped.private.coffee'];
-      store.api.invidious = ['https://yt.chocolatemoo53.com', 'https://eu.yt.chocolatemoo53.com', 'https://yt.omada.cafe'];
+      store.api.invidious = ['https://invi.susurrando.com', 'https://yt.chocolatemoo53.com', 'https://eu.yt.chocolatemoo53.com'];
       store.api.hyperpipe = 'https://hyperpipeapi.onrender.com';
       store.player.hls.api = [''];
       store.player.usePiped = false
